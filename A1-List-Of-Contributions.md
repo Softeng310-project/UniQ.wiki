@@ -15,7 +15,7 @@
 - Created Header and Navbar component | [Issue #2](https://github.com/Softeng310-project/UniQ/issues/2)
 - Created drop down menu for Navbar elements | [Issue #26](https://github.com/Softeng310-project/UniQ/issues/26)
 - Connected the Results page to the MongoDB to populate the Details of each item from the MongoDB | [Issue #68](https://github.com/Softeng310-project/UniQ/issues/68)
-- Co-Created the Wiki with [Muhammad Mohamad Hanafiah] | [Issue #69](https://github.com/Softeng310-project/UniQ/issues/69)
+- Co-Created the Wiki with [Muhammad Mohamad Hanafiah](#muhammad-mohamad-hanafiah---embers2512) | [Issue #69](https://github.com/Softeng310-project/UniQ/issues/69)
 
 ## [Nathan Turley - ntur101](https://github.com/ntur101)
 
@@ -45,4 +45,4 @@
 - Created [Contributor Guidelines](../blob/main/CONTRIBUTING.md) | [Issue #10](https://github.com/Softeng310-project/UniQ/issues/10)
 - Created [Code of Conduct](../blob/main/CODE_OF_CONDUCT.MD) | [Issue #9](https://github.com/Softeng310-project/UniQ/issues/9)
 - Linked Snyk to the repository | [Issue #34](https://github.com/Softeng310-project/UniQ/issues/34)
-- Co-Created the Wiki with [Kieran McKenna] | [Issue #69](https://github.com/Softeng310-project/UniQ/issues/69)
+- Co-Created the Wiki with [Kieran McKenna](#kieran-mckenna---kmck133) | [Issue #69](https://github.com/Softeng310-project/UniQ/issues/69)
