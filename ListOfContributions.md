@@ -2,11 +2,12 @@
 
 ## [Daniel Kim - Dkim04](https://github.com/Dkim04)
 
-- Connected Results page to the MongoDB | [Issue #67](../../issues/67)
-- Converted the Results and Filter sections into separate components | [Issue #59](../../issues/59), [Issue #63](../../issues/63)
-- Created Course Book Results page | [Issue #5](../../issues/5)
+- Connected Results page to the MongoDB | [Issue #67](Softeng310-project/UniQ/issues/67)
+- Converted the Results and Filter sections into separate components | [Issue #59](Softeng310-project/UniQ/issues/59), [Issue #63](Softeng310-project/UniQ/issues/63)
+- Created Course Book Results page | [Issue #5](Softeng310-project/UniQ/issues/5)
 - Populated MongoDB with some mock data for Engineering course books | [Issue #55](../../issues/55)
 - Co-Created New Arrivals side scrolling carousel with [Nathan Turley](#nathan-turley---ntur101) | [Issue #4](../../issues/4)
+- Co-Created results filter for 'Years' with [Minseo Kim](#minseo-kim---minseo421) | [Issue #61](../../issues/61)
 
 ## [Kieran McKenna - kmck133](https://github.com/kmck133)
 
@@ -37,10 +38,11 @@
 - Created custom 404 Error page and 'Not Implemented Yet' page | [Issue #27](../../issues/27)
 - Created a template to use for the schema in MongoDB | [Issue #8](../../issues/8)
 - Completed the [Read Me file](../blob/main/README.md) | [Issue #71](../../issues/71)
+- Co-Created results filter for 'Years' with [Daniel Kim](#daniel-kim---dkim04) | [Issue #61](../../issues/61)
 
 ## [Muhammad Mohamad Hanafiah - Embers2512](https://github.com/Embers2512)
 
 - Created [Contributor Guidelines](../blob/main/CONTRIBUTING.md) | [Issue #10](../../issues/10)
-- Created [Code of Conduct](../blob/main/CODE_OF_CONDUCT.md) | [Issue #9](../../issues/9)
+- Created [Code of Conduct](../blob/main/CODE_OF_CONDUCT.MD) | [Issue #9](../../issues/9)
 - Linked Snyk to the repository | [Issue #34](../../issues/34)
 - Completed the Wiki | [Issue #69](../../issues/69)
