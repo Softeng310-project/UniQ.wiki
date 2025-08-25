@@ -1,5 +1,3 @@
-# List of Contributions
-
 ## [Daniel Kim - Dkim04](https://github.com/Dkim04)
 
 - Connected Results page to the MongoDB | [Issue #67](https://github.com/Softeng310-project/UniQ/issues/67)
