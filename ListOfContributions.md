@@ -2,7 +2,7 @@
 
 ## [Daniel Kim - Dkim04](https://github.com/Dkim04)
 
-- Connected Results page to the MongoDB | [Issue #67](Softeng310-project/UniQ/issues/67)
+- Connected Results page to the MongoDB | [Issue #67](https://github.com/Softeng310-project/UniQ/issues/67)
 - Converted the Results and Filter sections into separate components | [Issue #59](Softeng310-project/UniQ/issues/59), [Issue #63](Softeng310-project/UniQ/issues/63)
 - Created Course Book Results page | [Issue #5](Softeng310-project/UniQ/issues/5)
 - Populated MongoDB with some mock data for Engineering course books | [Issue #55](../../issues/55)
