@@ -6,6 +6,7 @@
 - Populated MongoDB with some mock data for Engineering course books | [Issue #55](https://github.com/Softeng310-project/UniQ/55)
 - Co-Created New Arrivals side scrolling carousel with [Nathan Turley](#nathan-turley---ntur101) | [Issue #4](https://github.com/Softeng310-project/UniQ/issues/4)
 - Co-Created results filter for 'Years' with [Minseo Kim](#minseo-kim---minseo421) | [Issue #61](https://github.com/Softeng310-project/UniQ/issues/61)
+- Added Comments to the code | [Issue #76](https://github.com/Softeng310-project/UniQ/issues/76)
 
 ## [Kieran McKenna - kmck133](https://github.com/kmck133)
 
@@ -14,6 +15,7 @@
 - Created Header and Navbar component | [Issue #2](https://github.com/Softeng310-project/UniQ/issues/2)
 - Created drop down menu for Navbar elements | [Issue #26](https://github.com/Softeng310-project/UniQ/issues/26)
 - Connected the Results page to the MongoDB to populate the Details of each item from the MongoDB | [Issue #68](https://github.com/Softeng310-project/UniQ/issues/68)
+- Co-Created the Wiki with [Muhammad Mohamad Hanafiah] | [Issue #69](https://github.com/Softeng310-project/UniQ/issues/69)
 
 ## [Nathan Turley - ntur101](https://github.com/ntur101)
 
@@ -43,4 +45,4 @@
 - Created [Contributor Guidelines](../blob/main/CONTRIBUTING.md) | [Issue #10](https://github.com/Softeng310-project/UniQ/issues/10)
 - Created [Code of Conduct](../blob/main/CODE_OF_CONDUCT.MD) | [Issue #9](https://github.com/Softeng310-project/UniQ/issues/9)
 - Linked Snyk to the repository | [Issue #34](https://github.com/Softeng310-project/UniQ/issues/34)
-- Completed the Wiki | [Issue #69](https://github.com/Softeng310-project/UniQ/issues/69)
+- Co-Created the Wiki with [Kieran McKenna] | [Issue #69](https://github.com/Softeng310-project/UniQ/issues/69)
