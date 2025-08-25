@@ -25,6 +25,7 @@
 **Attendees: Daniel, Kieran, Meara, Minseo, Muhammad, Nathan**
 - Reviewed completion of everyone's tasks
 - Merged each task into the main repo via PR's
+- Went over how to make issues properly with everyone present
 - Created new tasks
 - Discussed project scope and what achievable tasks we can create by the deadline
 - Assigned new tasks to each member
@@ -35,7 +36,6 @@
 
 **Attendees: Daniel, Kieran, Meara, Minseo, Muhammad, Nathan**
 - Discussed how much is left before submission
-- Went over how to make issues properly with everyone present
 - Ended up staying for a while to make sure we were on track for a timely submission
 - Completed many standing GitHub issues
 - Discussed the demo, who is making the slides and who is presenting
