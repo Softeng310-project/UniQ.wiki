@@ -7,6 +7,8 @@ Caleb Jung (cjun818) - [Cj5822](https://github.com/Cj5822)
 Eddie Kim (hkim807) - [hkim807](https://github.com/hkim807)
 
 Jaeha Chang (jcha513) - [jcha513](https://github.com/jcha513)
+- Added maximum and minimum price range filter in the filter side bar
+- Refactored filter side page class due to repetitive code
 
 Kevin Kim (kkim985) - [kkim985](https://github.com/kkim985)
 
