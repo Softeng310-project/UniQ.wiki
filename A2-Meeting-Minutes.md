@@ -1,4 +1,4 @@
-# # In-Person Meeting 18/09/25
+# In-Person Meeting 18/09/25
 - Received repo for all team members
 - Allocated issues for each team mate
 
