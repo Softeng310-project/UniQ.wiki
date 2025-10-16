@@ -11,5 +11,7 @@ Jaeha Chang (jcha513) - [jcha513](https://github.com/jcha513)
 - Refactored filter side page class due to repetitive code
 
 Kevin Kim (kkim985) - [kkim985](https://github.com/kkim985)
+- Added breadcrumbs navigation functionality and can navigate to the page when clicked
+- Refactored Footer.tsx for better readability and reduce repetition
 
 Lucas Jung (ljun123) - [lucasjung2004](https://github.com/lucasjung2004)
