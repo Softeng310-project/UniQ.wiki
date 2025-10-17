@@ -1,5 +1,5 @@
 Andrew Jeon (ajeo563) - [Seungman6725](https://github.com/ajeon6725)
-- Populate MongoDB Database
+- Populated MongoDB Database
 - Added viewCount functionality to products
 
 Caleb Jung (cjun818) - [Cj5822](https://github.com/Cj5822)
