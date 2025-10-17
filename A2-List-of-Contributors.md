@@ -1,6 +1,8 @@
 Andrew Jeon (ajeo563) - [Seungman6725](https://github.com/ajeon6725)
 - Populated MongoDB Database
 - Added viewCount functionality to products
+- Created ProductDetails component
+- Created product detail pages and routes
 
 Caleb Jung (cjun818) - [Cj5822](https://github.com/Cj5822)
 
