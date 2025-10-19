@@ -5,6 +5,14 @@ Andrew Jeon (ajeo563) - [Seungman6725](https://github.com/ajeon6725)
 - Created product detail pages and routes
 
 Caleb Jung (cjun818) - [Cj5822](https://github.com/Cj5822)
+- Add comprehensive cart page component with item listing, quantity controls, and order summary.
+- Create index file for cleaner cart component imports.
+- Create cart page route that renders the CartPage component, making the cart accessible at /cart URL.
+- Import and add CartProvider to root layout to enable global cart state access throughout the application.
+- Change cart button link from /not-implemented to /cart and Import and use useCart hook to get cart item count.
+- Add functional "Add to Cart" button to book details, Import useCart hook and useRouter.
+- Add React Context API for managing shopping cart state across the application.
+- Refactor navbar file to improve maintainability and readability.
 
 Eddie Kim (hkim807) - [hkim807](https://github.com/hkim807)
 - Built authentication procedure with signup, signin, and logout using MongoDB, JWTs, bcrypt, and HTTP-only cookies.
@@ -23,6 +31,3 @@ Kevin Kim (kkim985) - [kkim985](https://github.com/kkim985)
 - Refactored Footer.tsx for better readability and reduce repetition
 
 Lucas Jung (ljun123) - [lucasjung2004](https://github.com/lucasjung2004)
-- Created results page for notebooks & pads, writing supplies and other
-- Added breadcrumbs for notebooks & pads, writing supplies and other
-- Refactored productResults.Utils.ts file 
