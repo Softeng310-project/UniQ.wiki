@@ -120,4 +120,4 @@ The refactor establishes a consistent architectural pattern: isolate repeated UI
 *   **Clearer separation of concerns** between presentation, business logic, and configuration
 *   **Better developer experience** with single sources of truth and predictable function behaviour
 
-As subsequent work continues, developers experience clearer boundaries, faster onboarding, and fewer merge conflicts. Future A2 extensions—such as adding analytics tracking to all filters, new navigation sections, or additional product operations—will require minimal edits and carry significantly lower risk. The established patterns provide a template for extending other areas of the codebase with the same maintainability benefits.
+As subsequent work continues, developers experience clearer boundaries, faster onboarding, and fewer merge conflicts. Future A2 extensions—such as adding analytics tracking to all filters, new navigation sections, or additional product operations-will require minimal edits and carry significantly lower risk. The established patterns provide a template for extending other areas of the codebase with the same maintainability benefits.
