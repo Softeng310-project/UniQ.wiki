@@ -31,3 +31,8 @@ Kevin Kim (kkim985) - [kkim985](https://github.com/kkim985)
 - Refactored Footer.tsx for better readability and reduce repetition
 
 Lucas Jung (ljun123) - [lucasjung2004](https://github.com/lucasjung2004)
+- Created results page for notebooks & pads, writing supplies and other
+- Added breadcrumbs for notebooks and pads, writing supplies and other
+- Created a script to populate the database with dummy data
+- Refactored productResultsUtils.ts file for better readability and reduce repetition
+
